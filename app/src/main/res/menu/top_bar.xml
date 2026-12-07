@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_people" android:icon="@drawable/ic_search"
+        android:iconTint="@color/ym_text" android:title="@string/action_people"
+        app:showAsAction="always" />
+    <item android:id="@+id/action_notifications" android:icon="@drawable/ic_bell"
+        android:iconTint="@color/ym_text" android:title="@string/action_notifications"
+        app:showAsAction="always" />
+</menu>

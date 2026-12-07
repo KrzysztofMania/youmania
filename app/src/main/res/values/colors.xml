@@ -1,0 +1,8 @@
+<resources>
+    <color name="ym_bg">#090E1B</color>
+    <color name="ym_panel">#111A2B</color>
+    <color name="ym_blue">#4285F4</color>
+    <color name="ym_orange">#FF922E</color>
+    <color name="ym_text">#EDF3FF</color>
+    <color name="ym_muted">#9AA9C2</color>
+</resources>

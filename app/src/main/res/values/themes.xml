@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.YouMania" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ym_blue</item>
+        <item name="android:windowBackground">@color/ym_bg</item>
+        <item name="android:statusBarColor">@color/ym_panel</item>
+        <item name="android:navigationBarColor">@color/ym_panel</item>
+    </style>
+</resources>

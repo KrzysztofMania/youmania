@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">YouMania</string>
+    <string name="nav_home">Główna</string>
+    <string name="nav_groups">Grupy</string>
+    <string name="nav_add">Dodaj</string>
+    <string name="nav_messages">Wiadomości</string>
+    <string name="nav_profile">Profil</string>
+    <string name="action_people">Znajomi</string>
+    <string name="action_notifications">Powiadomienia</string>
+</resources>
